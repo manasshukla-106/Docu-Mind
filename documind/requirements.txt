@@ -10,4 +10,3 @@ sentence-transformers>=2.5.0
 python-dotenv>=1.0.1
 fpdf2>=2.8.0
 # Only needed to regenerate the bundled demo PDF (python tools/make_sample_pdf.py)
-fpdf2>=3.0.0
